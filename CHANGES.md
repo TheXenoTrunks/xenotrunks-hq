@@ -1,3 +1,18 @@
+# Update 16 (2 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the official Extra Raid vs Goku (Bandai information post id1861, published 2 Dec 2026). PlayStation/Switch/Steam 3 Dec 8:00 PM – 9 Dec 10:00 PM PT (4 Dec 04:00 – 10 Dec 06:00 UTC); Xbox 4 Dec 4:00 AM – 10 Dec 6:00 AM JST (3 Dec 19:00 – 9 Dec 21:00 UTC). New tp_a card `raid-goku-extra.webp`. Checked-on date moved to 2 Dec.
+- **Wording:** the Extra Raid vs Goku card says Titles “More” and “Avenger”, matching Bandai's English (Title), not Street Names.
+- **Checked, unchanged:** Super 17 (Lite) raid still runs to 3 Dec 06:00 UTC and moves to Past events by itself; Final Festival (Week 5 Expert Mission to 6 Dec) and Festival Shop cards unchanged; no new Bandai EU news since 13 Nov.
+
+# Update 15 (27 Nov 2026, preview branch)
+
+Not live. Needs Xeno Trunks approval before merging preview to main. Layout unchanged. No prices, payments or release promises.
+
+- **Corrected:** Super 17 (Lite) raid card now says "Hercule Badge" (the English in-game name) instead of "Satan Badge", matching the Gohan card. Checked-on date moved to 27 Nov.
+- **Checked, unchanged:** no new raid or XV2 announcement beyond id1860.
+
 # Update 14 (26 Nov 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview → main. Layout unchanged. No prices, payments or release promises.
