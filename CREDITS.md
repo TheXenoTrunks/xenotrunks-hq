@@ -90,3 +90,7 @@ Quest card pictures are Xeno Trunks’ own work, shown in a CSS Xeno Time Patrol
 ## Update 13 (25 Nov 2026)
 
 - `assets/uploads/raid-super-17-lite.webp` (1600×900, theme tp_a): Xeno Time Patrol design built from the official in-game raid image for post id1860 (https://dbx.bn-ent.net/information/#id1860), with the printed ©B/S·T ©BNEI mark removed from the image and the credit shown on the page. © Bandai Namco Entertainment Inc. / Bird Studio, Shueisha, Toei Animation.
+
+## Update 16 (2 Dec 2026)
+
+- `assets/uploads/raid-goku-extra.webp` (1600×900, theme tp_a): Xeno Time Patrol design built from the official raid image for post id1861 (https://dbx.bn-ent.net/information/#id1861), cropped to the Goku panel, with the printed ©B/S·T ©BNEI mark removed from the image and the credit shown on the page. © Bandai Namco Entertainment Inc. / Bird Studio, Shueisha, Toei Animation.

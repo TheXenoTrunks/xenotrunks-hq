@@ -3,9 +3,37 @@
   "title": "This week in the Time Patrol.",
   "intro": "Official raids and events, in short. Full details are at each official source.",
   "show_images": true,
-  "updated": "2026-11-27",
-  "updated_note": "Checked 27 Nov 2026. Status badges are computed from starts_at / ends_at (and platform windows) in the visitor’s current time. Ended raids and events move to Past events automatically. Announcements with no end date stay visible.",
+  "updated": "2026-12-02",
+  "updated_note": "Checked 2 Dec 2026. Status badges are computed from starts_at / ends_at (and platform windows) in the visitor’s current time. Ended raids and events move to Past events automatically. Announcements with no end date stay visible.",
   "items": [
+    {
+      "id": "raid-extra-goku",
+      "kind": "raid",
+      "hidden": false,
+      "kicker": "Extra Raid",
+      "title": "EXTRA RAID: vs Goku",
+      "date_label": "4 – 10 Dec 2026 (platform windows)",
+      "starts_at": "2026-12-03T19:00:00+00:00",
+      "ends_at": "2026-12-10T06:00:00+00:00",
+      "summary": "New official Extra Raid, published 2 December 2026 in Bandai's information post id1861. The boss awakens during the battle, gets stronger with every defeat, and from level 99 the fight loops at level 99. PlayStation, Nintendo Switch and Steam run 3 Dec, 8:00 PM – 9 Dec, 10:00 PM PT (4 Dec, 04:00 UTC – 10 Dec, 06:00 UTC). Xbox (official Japanese clock) runs 4 Dec, 4:00 AM – 10 Dec, 6:00 AM JST (3 Dec, 19:00 UTC – 9 Dec, 21:00 UTC). Participation rewards are Hercule Badge (Common) ×1 and TP Medals ×50. Higher damage tiers also award more TP and STP Medals, Artwork 884, 988 and 1039, and the Street Names “More” (5,000 damage) and “Avenger” (100,000 damage); see the official post for the full list. Entry is via the Time Rift (big blue hole floating in the sky). The official post says schedule and rewards may change without notice.",
+      "source_label": "Official Xenoverse 2 information (id1861)",
+      "source_url": "https://dbx.bn-ent.net/information/#id1861",
+      "windows": [
+        {
+          "platforms": "PlayStation, Nintendo Switch and Steam",
+          "starts_at": "2026-12-03T20:00:00-08:00",
+          "ends_at": "2026-12-09T22:00:00-08:00"
+        },
+        {
+          "platforms": "Xbox",
+          "starts_at": "2026-12-04T04:00:00+09:00",
+          "ends_at": "2026-12-10T06:00:00+09:00"
+        }
+      ],
+      "image": "assets/uploads/raid-goku-extra.webp",
+      "image_alt": "Xeno Time Patrol card: Goku seen from below in his orange gi, titled Extra Raid vs Goku, 4 – 10 Dec 2026.",
+      "image_credit": "Xeno Time Patrol design; in-game screenshot © Bandai Namco Entertainment Inc. / Bird Studio, Shueisha, Toei Animation"
+    },
     {
       "id": "raid-super-17-lite",
       "kind": "raid",
