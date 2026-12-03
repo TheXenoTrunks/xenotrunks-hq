@@ -1,3 +1,11 @@
+# Update 17 (3 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged. No prices, payments or release promises.
+
+- **Added:** on the Gohan (Beast) Lite raid card, a dated note that Bandai's official notice (3 Dec 2026, @dbgame_official and @dragonballgames) says Artwork 1038 (50,000-damage reward) was not distributed correctly and eligible players will get it via Timespace Delivery.
+- **Ended:** the Super 17 (Lite) raid closed on 3 Dec (14:00 Perth), so its card now uses past-tense wording and "ended". Checked-on date moved to 3 Dec.
+- **Checked, unchanged:** Extra Raid vs Goku starts 4 Dec 03:00 Perth (card already in place); Final Festival and Festival Shop cards.
+
 # Update 16 (2 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
