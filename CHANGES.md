@@ -1,3 +1,10 @@
+# Update 19 (9 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the official themed World Tournament: Red Ribbon Army only (Bandai information post id1863, published 9 Dec 2026). PlayStation/Switch/Steam 10 Dec 10:00 – 11 Dec 22:00 JST (10 Dec 9:00 AM – 11 Dec 9:00 PM Perth); Xbox 10 Dec 18:00 – 12 Dec 06:00 JST (10 Dec 5:00 PM – 12 Dec 5:00 AM Perth). New tp_a card `event-world-tournament-id1863.webp`. Checked-on date moved to 9 Dec.
+- **Checked, unchanged:** Extra Raid vs Goku runs to 10 Dec 14:00 Perth and moves to Past events by itself; Final Festival (Week 6) and Festival Shop cards unchanged.
+
 # Update 17 (3 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged. No prices, payments or release promises.
