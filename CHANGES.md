@@ -1,3 +1,10 @@
+# Update 21 (11 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the official themed World Tournament: Legendary Pack 1 only (Pikkon and Toppo (God of Destruction); Bandai information post id1864, published 11 Dec 2026). PlayStation/Switch/Steam 12 Dec 10:00 – 22:00 JST; Xbox 12 Dec 18:00 – 13 Dec 06:00 JST. New tp_a card `event-world-tournament-id1864.webp`. Checked-on date moved to 11 Dec.
+- **Checked, unchanged:** World Tournament: Red Ribbon Army only ends 12 Dec 06:00 JST (Xbox) and moves to Past events by itself; Final Festival (Week 6) and Festival Shop cards unchanged.
+
 # Update 19 (9 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
