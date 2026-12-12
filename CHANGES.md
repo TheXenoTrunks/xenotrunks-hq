@@ -1,3 +1,10 @@
+# Update 22 (12 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the official themed World Tournament: Infinite History Saga pack only (Android 17 (DB Super), Jiren, Fu and Goku (Ultra Instinct); Bandai information post id1865, published 12 Dec 2026). PlayStation/Switch/Steam 13 Dec 10:00 – 14 Dec 20:00 JST; Xbox 13 Dec 18:00 – 15 Dec 06:00 JST. New tp_a card `event-world-tournament-id1865.webp`. Checked-on date moved to 12 Dec.
+- **Checked, unchanged:** World Tournament: Red Ribbon Army only has ended and sits in Past events by itself; Legendary Pack 1 only (Update 21, still on preview) ends 13 Dec 06:00 JST (Xbox) and moves to Past events by itself; Final Festival (Week 6) and Festival Shop cards unchanged.
+
 # Update 21 (11 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
