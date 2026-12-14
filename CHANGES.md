@@ -1,3 +1,12 @@
+# Update 23 (14 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** announcement card for the 3rd Super Fashion Contest winners' special loading screen illustrations: distributed to all Time Patrollers in stages from 12 January 2027 (official @dragonballgames and @dbgame_official posts, 14 Dec 2026, 10:00 UTC). New tp_a card `fashion-contest-loading-screens.webp`.
+- **Updated:** Final Festival card now shows Week 7: Parallel Quest (14–20 Dec) with a new tp_a card `festival-final-week-7.webp` (replaces the Week 6 image); re-checked date moved to 14 Dec.
+- **Ended:** past-tense wording and "(ended)" date labels for World Tournament: Red Ribbon Army only (id1863) and Legendary Pack 1 only (id1864).
+- **Checked, unchanged:** World Tournament: Infinite History Saga pack only (id1865) is still running until 15 Dec 06:00 JST (Xbox) and moves to Past events by itself; no newer Bandai information post than id1865. Checked-on date moved to 14 Dec.
+
 # Update 22 (12 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
