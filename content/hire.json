@@ -139,6 +139,38 @@
     "title": "Already agreed a commission?",
     "button_label": "Pay for an agreed commission (PayPal)",
     "button_url": "https://www.paypal.com/ncp/payment/J5X7PZENXP5GW",
-    "note": "Only pay after Xeno Trunks has confirmed the scope and price with you on Discord. Payment goes through PayPal’s secure page. Never send passwords or card details in DMs."
+    "note": "Only pay after Xeno Trunks has confirmed the scope and price with you on Discord. You type in the agreed amount in US dollars (USD) on PayPal’s secure page, where it shows “Xeno Trunks”. Put your Discord username and the commission name in the notes box. Never send passwords or card details in DMs."
+  },
+  "terms": {
+    "enabled": true,
+    "kicker": "Terms",
+    "title": "Commission terms",
+    "items": [
+      {
+        "text": "Agree first, pay second: message me on Discord, we agree the scope, then you pay. Price is quoted per job and agreed before payment."
+      },
+      {
+        "text": "Payment is upfront, in USD, through PayPal. Bigger jobs can be split 50% upfront and 50% on delivery if we agree that first."
+      },
+      {
+        "text": "Included: the quest as agreed, tested on my setup, with short install notes."
+      },
+      {
+        "text": "Delivery: as a file (.x2m or zip) sent to you on Discord."
+      },
+      {
+        "text": "Revisions: reasonable small tweaks to what we agreed. Big scope changes are a new quote."
+      },
+      {
+        "text": "Refunds: full refund if I haven’t started work yet. Once work has started, payment isn’t refundable."
+      },
+      {
+        "text": "I may show the finished mod and trailer on my YouTube channel and socials, with credit to you for the idea, unless we agreed it stays private."
+      },
+      {
+        "text": "Commissioned mods must not be sold, paywalled or reuploaded as paid content."
+      }
+    ],
+    "tip_note": "Tips are voluntary gifts to support my free mods: nothing is owed and they’re non-refundable."
   }
 }

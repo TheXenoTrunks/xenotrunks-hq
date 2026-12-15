@@ -1,3 +1,11 @@
+# Update 25 (15 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main.
+
+- **Work with me:** new "Commission terms" box under the payment button (agree first, price quoted per job and agreed before payment, USD upfront via PayPal, what's included, file delivery, small-tweak revisions, refunds only before work starts, YouTube showcasing, no reselling, plus a one-line tip disclaimer). No fixed prices. New optional content/hire.json "terms" block rendered by site.js; CMS fields added in .pages.yml. Payment note now says you type in the agreed amount in USD and that PayPal shows "Xeno Trunks".
+- **Support / tip button:** not added yet. The tip link could not be created through the API, so the "paypal" block in content/settings.json stays enabled: false. Ready to switch on once a tip URL exists.
+- Fallback copies regenerated.
+
 # Update 24 (15 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged.

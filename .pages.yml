@@ -1030,6 +1030,26 @@ content:
             type: string
           - name: note
             type: text
+      - name: terms
+        label: Commission terms
+        description: Short terms shown under the payment button on Work with me.
+        type: object
+        fields:
+          - name: enabled
+            type: boolean
+          - name: kicker
+            type: string
+          - name: title
+            type: string
+          - name: items
+            type: object
+            list: true
+            fields:
+              - name: text
+                type: text
+          - name: tip_note
+            label: Tip disclaimer line
+            type: text
       - name: steps
         type: object
         list: true

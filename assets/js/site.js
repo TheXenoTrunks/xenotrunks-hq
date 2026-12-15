@@ -677,6 +677,7 @@
       (steps ? '<h3 class="steps-title">How it works</h3><ol class="hire-steps">' + steps + "</ol>" : "") +
       formHtml +
       commissionPayHtml(data.payment) +
+      commissionTermsHtml(data.terms) +
       (data.rules ? '<p class="rules">' + txt(data.rules) + "</p>" : "");
     if (f.enabled !== false) bindEnquiry(email);
 
@@ -700,6 +701,18 @@
       (pay.title ? "<h3>" + esc(pay.title) + "</h3>" : "") +
       '<div class="hire-cta"><a class="btn outline" id="hire-pay-btn" ' + linkAttrs(url) + ">" + esc(pay.button_label || "Pay for an agreed commission (PayPal)") + "</a>" +
       (pay.note ? "<small>" + txt(pay.note) + "</small>" : "") + "</div></div>";
+  }
+
+  // Commission terms (content/hire.json → terms). Shown only when enabled and it has items.
+  function commissionTermsHtml(t) {
+    if (!t || t.enabled === false || !t.items || !t.items.length) return "";
+    var li = "";
+    for (var i = 0; i < t.items.length; i++) { if (t.items[i] && t.items[i].text) li += "<li>" + txt(t.items[i].text) + "</li>"; }
+    if (!li) return "";
+    return '<div class="hire-terms" id="hire-terms">' +
+      (t.kicker ? '<p class="kicker">' + esc(t.kicker) + "</p>" : "") +
+      "<h3>" + esc(t.title || "Commission terms") + "</h3><ul>" + li + "</ul>" +
+      (t.tip_note ? '<p class="terms-tip">' + txt(t.tip_note) + "</p>" : "") + "</div>";
   }
 
   function bindEnquiry(email) {
