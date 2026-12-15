@@ -710,7 +710,7 @@
     try { hire = window.__HQ_HIRE || {}; } catch (e) { hire = {}; }
     var c = document.getElementById("hub-commission");
     if (c) c.innerHTML = commissionPayHtml(hire.payment);
-    var tm = document.getElementById("hub-terms");
+    var tm = document.getElementById("terms");
     if (tm) tm.innerHTML = commissionTermsHtml(hire.terms);
     var hp = document.getElementById("hub-patreon");
     var pc = s && s.hub_patreon;
@@ -900,6 +900,16 @@
     renderWork(all[6]);
     renderHire(all[7]);
     renderProducts(all[8]);
+    // Links such as #terms point at content that is filled in after the JSON loads,
+    // so jump to the anchor again once everything has rendered.
+    if (location.hash && location.hash.length > 1) {
+      var target = null;
+      try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { target = null; }
+      if (target) {
+        requestAnimationFrame(function () { target.scrollIntoView(); });
+        window.addEventListener("load", function () { target.scrollIntoView(); });
+      }
+    }
   });
   }
   // Online, content comes from content/*.json. When the page is opened as a local file

@@ -316,7 +316,7 @@
       .work-tile { aspect-ratio: 21/8; }
     }
     /* Update 4 (preview): functional pass — quests, enquiry form, clutter, phone */
-    section[id], #enquiry, #enq-out { scroll-margin-top: calc(var(--nav-h) + 16px); }
+    section[id], #terms, #enquiry, #enq-out { scroll-margin-top: calc(var(--nav-h) + 16px); }
     .menu-btn { min-height: 44px; min-width: 64px; justify-content: center; align-items: center; }
     .coming-note { margin: 4px 0 0; width: 100%; color: var(--muted); font-size: 1rem; }
     .paypal-off { padding: 14px 18px; border: 1px dashed rgba(167,180,200,0.35); border-radius: 8px; background: var(--panel); }
@@ -343,7 +343,7 @@
     .hub-patreon .kicker { margin: 0 0 6px; }
     .hub-patreon h3 { margin: 0; }
     .hub-patreon p { margin: 10px 0 16px; color: var(--muted); line-height: 1.55; }
-    #hub-terms .hire-terms { margin-top: 24px; }
+    #terms .hire-terms { margin-top: 24px; }
     @media (max-width: 860px) { .hub-grid { grid-template-columns: minmax(0, 1fr); } }
     .hire-pay { margin-top: 32px; padding: 20px 22px; border: 1px solid rgba(196, 44, 116, 0.55); border-radius: 8px; background: var(--panel); }
     .hire-pay .kicker { margin: 0 0 6px; }

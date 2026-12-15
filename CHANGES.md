@@ -1,3 +1,14 @@
+# Update 30 (15 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main.
+
+- **Commission terms updated** (approved by Xeno Trunks on 15 Dec 2026): quoted per job in USD and agreed before work starts, 2 rounds of revisions included (extra revisions quoted separately), smaller jobs paid in full up front, big jobs 50% deposit to start and balance before delivery, refunds only before work starts, payment through the PayPal commission button or a PayPal invoice for big jobs, files delivered after payment. No prices shown.
+- **Terms anchor:** the Commission terms box is now `#terms`, so the terms link is https://thexenotrunks.github.io/xenotrunks-hq/#terms. The page jumps to the anchor again after the content loads, so direct #terms links land on the terms box.
+- **Commission invoice note and Revisions fact** now match the terms (balance before delivery; 2 rounds of revisions included).
+- **Support Xeno Trunks thank-you:** the tip card wording is now a personal thank-you. Tips are optional and help keep free mods free; supporters can add their Discord username in the PayPal note and opt in to the Supporter role in the Xeno Time Patrol Discord and a shout-out or YouTube credits. Credits are opt-in only. Tips stay separate from commission payments. The button still uses PayPal.me (https://www.paypal.com/paypalme/XenoTrunks); no new tip links.
+- The retired old tip link is still not used anywhere on the site.
+- Fallback copies and assets/css/base.css regenerated.
+
 # Update 28 (15 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main.

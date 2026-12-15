@@ -55,7 +55,7 @@
       },
       {
         "label": "Revisions",
-        "value": "[to confirm] rounds of small changes"
+        "value": "2 rounds of revisions included. Extra revisions are quoted separately."
       },
       {
         "label": "Platform",
@@ -143,7 +143,7 @@
     "intro": "Want your own custom Xenoverse 2 quest? Commissions are paid work. Every job is quoted individually: message me on Discord first, and we agree the scope and price before any payment.",
     "enquiry_label": "Send a commission enquiry",
     "enquiry_url": "#hire",
-    "invoice_note": "Bigger jobs can be paid by PayPal invoice, split 50% upfront and 50% on delivery, if we agree that first. I’ll send the invoice once we’ve agreed.",
+    "invoice_note": "Big jobs can be paid by PayPal invoice: 50% deposit to start, and the balance before delivery, if we agree that first. I’ll send the invoice once we’ve agreed.",
     "image": "assets/hub/xt-commission-card.jpg",
     "image_alt": "Xeno Trunks custom quest commissions: paid work, quoted per job and agreed before you pay. Xeno Trunks (custom character) with his sword, beside the Time Patrol logo."
   },
@@ -153,22 +153,28 @@
     "title": "Commission terms",
     "items": [
       {
-        "text": "Agree first, pay second: message me on Discord, we agree the scope, then you pay. Price is quoted per job and agreed before payment."
+        "text": "Quoted per job: every commission is priced individually, in US dollars (USD). We agree the price before any work starts."
       },
       {
-        "text": "Payment is upfront, in USD, through PayPal. Bigger jobs can be split 50% upfront and 50% on delivery if we agree that first."
+        "text": "Agree first, pay second: message me on Discord, we agree the scope and price, then you pay."
+      },
+      {
+        "text": "How to pay: through PayPal. Use the “Pay for an agreed commission (PayPal)” button above and type in the agreed USD amount. For big jobs, I can send you a PayPal invoice instead."
+      },
+      {
+        "text": "Smaller jobs are paid in full up front. Big jobs: 50% deposit to start, and the balance before delivery."
+      },
+      {
+        "text": "Revisions: every commission includes 2 rounds of revisions. Extra revisions, or big changes to what we agreed, are quoted separately."
+      },
+      {
+        "text": "Refunds: only before work starts. Once I’ve started work, payment isn’t refundable."
       },
       {
         "text": "Included: the quest as agreed, tested on my setup, with short install notes."
       },
       {
-        "text": "Delivery: as a file (.x2m or zip) sent to you on Discord."
-      },
-      {
-        "text": "Revisions: reasonable small tweaks to what we agreed. Big scope changes are a new quote."
-      },
-      {
-        "text": "Refunds: full refund if I haven’t started work yet. Once work has started, payment isn’t refundable."
+        "text": "Delivery: your files (.x2m or zip) are sent to you on Discord after payment."
       },
       {
         "text": "I may show the finished mod and trailer on my YouTube channel and socials, with credit to you for the idea, unless we agreed it stays private."
@@ -177,6 +183,6 @@
         "text": "Commissioned mods must not be sold, paywalled or reuploaded as paid content."
       }
     ],
-    "tip_note": "Looking to support my free mods instead? Tips are voluntary gifts: nothing is owed and they’re non-refundable."
+    "tip_note": "Looking to support my free mods instead? Tips are optional gifts, separate from commission payments, and they aren’t refundable."
   }
 }
