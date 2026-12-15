@@ -1,3 +1,17 @@
+# Update 26 (15 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main.
+
+- **New "Support / Hire Xeno Trunks" hub** (`#support`), between Work with me and Patreon. It puts every way to hire or support Xeno Trunks in one place:
+  - **Commissions (paid work):** "Hire me for a custom commission". Says every job is quoted individually and agreed on Discord before payment. Has a "Send a commission enquiry" button (jumps to the enquiry form), the existing "Pay for an agreed commission (PayPal)" button (https://www.paypal.com/ncp/payment/J5X7PZENXP5GW), and a note that bigger jobs can be paid by PayPal invoice, split 50% upfront and 50% on delivery, if agreed first.
+  - **Support Xeno Trunks (voluntary tip):** separate card with the tip button to https://www.paypal.com/ncp/payment/PLB-T465MJKFMWVK. Says tips are optional and "This is not for commission payments." The `paypal` block in content/settings.json is now enabled with this tip link.
+  - **Patreon:** "See the Patreon ranks" jumps to the Patreon section on this page, so the Patreon link isn't repeated.
+  - **Commission terms:** moved here from under the Work with me form. The tip line now reads "Looking to support my free mods instead? ...".
+- **Each PayPal link appears once:** the commission button and terms were moved out of Work with me into the hub, and the old PayPal placeholder under Patreon was removed.
+- Content: new optional `support_hub` and `hub_patreon` blocks and new `payment` fields (`intro`, `enquiry_label`, `enquiry_url`, `invoice_note`) in content/hire.json. Rendered by site.js. CMS fields added in .pages.yml.
+- Fallback copies and assets/css/base.css regenerated.
+- Note: the tip link still asks buyers for a shipping address on PayPal's side. Xeno Trunks needs to turn that off in PayPal.
+
 # Update 25 (15 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main.

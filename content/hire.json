@@ -135,11 +135,15 @@
   },
   "payment": {
     "enabled": true,
-    "kicker": "Payment",
-    "title": "Already agreed a commission?",
+    "kicker": "Commissions · Paid work",
+    "title": "Hire me for a custom commission",
     "button_label": "Pay for an agreed commission (PayPal)",
     "button_url": "https://www.paypal.com/ncp/payment/J5X7PZENXP5GW",
-    "note": "Only pay after Xeno Trunks has confirmed the scope and price with you on Discord. You type in the agreed amount in US dollars (USD) on PayPal’s secure page, where it shows “Xeno Trunks”. Put your Discord username and the commission name in the notes box. Never send passwords or card details in DMs."
+    "note": "Only pay after Xeno Trunks has confirmed the scope and price with you on Discord. You type in the agreed amount in US dollars (USD) on PayPal’s secure page, where it shows “Xeno Trunks”. Put your Discord username and the commission name in the notes box. Never send passwords or card details in DMs.",
+    "intro": "Want your own custom Xenoverse 2 quest? Commissions are paid work. Every job is quoted individually: message me on Discord first, and we agree the scope and price before any payment.",
+    "enquiry_label": "Send a commission enquiry",
+    "enquiry_url": "#hire",
+    "invoice_note": "Bigger jobs can be paid by PayPal invoice, split 50% upfront and 50% on delivery, if we agree that first. I’ll send the invoice once we’ve agreed."
   },
   "terms": {
     "enabled": true,
@@ -171,6 +175,6 @@
         "text": "Commissioned mods must not be sold, paywalled or reuploaded as paid content."
       }
     ],
-    "tip_note": "Tips are voluntary gifts to support my free mods: nothing is owed and they’re non-refundable."
+    "tip_note": "Looking to support my free mods instead? Tips are voluntary gifts: nothing is owed and they’re non-refundable."
   }
 }

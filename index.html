@@ -370,6 +370,22 @@
     .time-note { margin-top: 22px; padding: 14px 18px; border-left: 3px solid var(--cyan); background: var(--frame); border-radius: 0 8px 8px 0; }
     .time-note h4 { margin: 0 0 4px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--pink); }
     .time-note p { margin: 0; color: var(--muted); line-height: 1.5; }
+    .hub-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+    .hub-side { display: grid; gap: 20px; }
+    .hub-grid .hire-pay { margin-top: 0; }
+    .hire-pay .hub-intro { margin: 10px 0 0; color: var(--muted); line-height: 1.55; }
+    .hire-pay .hire-cta + .hire-cta { margin-top: 12px; }
+    .hire-pay .hub-invoice { margin: 14px 0 0; font-size: 0.92rem; color: var(--muted); line-height: 1.5; }
+    #paypal.paypal-tip { padding: 20px 22px; border: 1px solid rgba(76, 165, 221, 0.55); border-radius: 8px; background: var(--panel); }
+    #paypal.paypal-tip .kicker { margin: 0 0 6px; }
+    #paypal.paypal-tip h3 { margin: 0; }
+    #paypal.paypal-tip p { margin: 10px 0 16px; color: var(--muted); line-height: 1.55; }
+    .hub-patreon { padding: 20px 22px; border: 1px solid var(--line, rgba(76,165,221,0.35)); border-radius: 8px; background: var(--panel); }
+    .hub-patreon .kicker { margin: 0 0 6px; }
+    .hub-patreon h3 { margin: 0; }
+    .hub-patreon p { margin: 10px 0 16px; color: var(--muted); line-height: 1.55; }
+    #hub-terms .hire-terms { margin-top: 24px; }
+    @media (max-width: 860px) { .hub-grid { grid-template-columns: minmax(0, 1fr); } }
     .hire-pay { margin-top: 32px; padding: 20px 22px; border: 1px solid rgba(196, 44, 116, 0.55); border-radius: 8px; background: var(--panel); }
     .hire-pay .kicker { margin: 0 0 6px; }
     .hire-pay h3 { margin: 0; }
@@ -639,6 +655,27 @@
       </div>
     </section>
 
+    <section id="support">
+      <div class="wrap">
+        <div class="heading" id="support-heading">
+          <p class="kicker">Support / Hire</p>
+          <h2>Support / Hire Xeno Trunks.</h2>
+          <p>Thanks for being part of the Time Patrol. Here’s every way to hire me or support my work, all in one place.</p>
+        </div>
+        <div class="hub-grid">
+          <!-- Commission payment and terms: content/hire.json → payment / terms. Shown here once; not repeated in Work with me. -->
+          <div id="hub-commission"></div>
+          <div class="hub-side">
+            <!-- Tip button: content/settings.json → paypal. Plain link only. No PayPal script is ever loaded. -->
+            <div class="paypal-off" id="paypal" hidden></div>
+            <!-- Patreon: content/settings.json → hub_patreon. Links to the Patreon section on this page. -->
+            <div class="hub-patreon" id="hub-patreon" hidden></div>
+          </div>
+        </div>
+        <div id="hub-terms"></div>
+      </div>
+    </section>
+
     <section id="patreon" class="section-alt">
       <div class="wrap">
         <div class="mods-band">
@@ -652,12 +689,6 @@
         <div class="tiers" id="patreon-tiers"></div>
         <p class="tier-notes" id="patreon-notes"></p>
         <div class="patreon-cta" id="patreon-cta"></div>
-        <div class="support-grid">
-          <!-- PayPal is controlled by content/settings.json → paypal.enabled (off). Do not hard-code a payment link here. No PayPal script is ever loaded. -->
-          <div class="paypal-off" id="paypal">
-            <p><b>PayPal:</b> PayPal support will be added once the Business account is verified. There is no payment link yet.</p>
-          </div>
-        </div>
       </div>
     </section>
 

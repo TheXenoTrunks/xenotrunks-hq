@@ -212,8 +212,13 @@
           payBtn = "";
         }
         if (payOk) {
-          box.className = "paypal-soon";
+          box.hidden = false;
+          box.className = "paypal-tip";
           box.innerHTML = '<p class="kicker">' + esc(pay.kicker || "PayPal") + "</p><h3>" + esc(title) + "</h3><p>" + esc(text) + "</p>" + payBtn;
+        } else if (box.closest("#support")) {
+          // Support hub: when off, show nothing at all.
+          box.hidden = true;
+          box.innerHTML = "";
         } else {
           // Disabled: one short text line, no button and no link.
           box.className = "paypal-off";
@@ -221,6 +226,7 @@
         }
       }
     }
+    renderSupportHub(s);
     if (s.about) {
       var a = s.about;
       setImg("about-image", a.image, a.image_alt);
@@ -676,8 +682,6 @@
       portfolioHtml(data.portfolio) +
       (steps ? '<h3 class="steps-title">How it works</h3><ol class="hire-steps">' + steps + "</ol>" : "") +
       formHtml +
-      commissionPayHtml(data.payment) +
-      commissionTermsHtml(data.terms) +
       (data.rules ? '<p class="rules">' + txt(data.rules) + "</p>" : "");
     if (f.enabled !== false) bindEnquiry(email);
 
@@ -691,16 +695,50 @@
     }
   }
 
+
+  // Support / Hire hub (index.html #support). Commission block + terms come from content/hire.json;
+  // the tip button comes from content/settings.json → paypal; the Patreon card from → hub_patreon.
+  function renderSupportHub(s) {
+    var hub = document.getElementById("support");
+    if (!hub) return;
+    var cfg = (s && s.support_hub) || {};
+    if (cfg.enabled === false) { hub.hidden = true; return; }
+    var hd = document.getElementById("support-heading");
+    if (hd) hd.innerHTML = '<p class="kicker">' + esc(cfg.kicker || "Support / Hire") + "</p><h2>" + esc(cfg.title || "Support / Hire Xeno Trunks.") + "</h2>" + (cfg.intro ? "<p>" + txt(cfg.intro) + "</p>" : "");
+    var hire = {};
+    try { hire = window.__HQ_HIRE || {}; } catch (e) { hire = {}; }
+    var c = document.getElementById("hub-commission");
+    if (c) c.innerHTML = commissionPayHtml(hire.payment);
+    var tm = document.getElementById("hub-terms");
+    if (tm) tm.innerHTML = commissionTermsHtml(hire.terms);
+    var hp = document.getElementById("hub-patreon");
+    var pc = s && s.hub_patreon;
+    if (hp) {
+      if (pc && pc.enabled !== false) {
+        var u = safeUrl(pc.url || "#patreon") || "#patreon";
+        var ext = /^https:\/\//i.test(u);
+        hp.hidden = false;
+        hp.innerHTML = (pc.kicker ? '<p class="kicker">' + esc(pc.kicker) + "</p>" : "") + "<h3>" + esc(pc.title || "Join the Patreon") + "</h3>" +
+          (pc.text ? "<p>" + txt(pc.text) + "</p>" : "") +
+          '<a class="btn outline" href="' + esc(u) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : "") + ">" + esc(pc.button_label || "See the Patreon ranks") + "</a>";
+      } else { hp.hidden = true; }
+    }
+  }
+
   // Commission payment button (content/hire.json → payment). Only shown when enabled and the link is https.
   function commissionPayHtml(pay) {
     if (!pay || pay.enabled === false) return "";
     var url = safeUrl(pay.button_url);
     if (!/^https:\/\//i.test(url)) return "";
+    var enq = safeUrl(pay.enquiry_url);
     return '<div class="hire-pay" id="hire-pay">' +
       (pay.kicker ? '<p class="kicker">' + esc(pay.kicker) + "</p>" : "") +
       (pay.title ? "<h3>" + esc(pay.title) + "</h3>" : "") +
+      (pay.intro ? '<p class="hub-intro">' + txt(pay.intro) + "</p>" : "") +
+      (enq && pay.enquiry_label ? '<div class="hire-cta"><a class="btn" href="' + esc(enq) + '">' + esc(pay.enquiry_label) + "</a></div>" : "") +
       '<div class="hire-cta"><a class="btn outline" id="hire-pay-btn" ' + linkAttrs(url) + ">" + esc(pay.button_label || "Pay for an agreed commission (PayPal)") + "</a>" +
-      (pay.note ? "<small>" + txt(pay.note) + "</small>" : "") + "</div></div>";
+      (pay.note ? "<small>" + txt(pay.note) + "</small>" : "") + "</div>" +
+      (pay.invoice_note ? '<p class="hub-invoice">' + txt(pay.invoice_note) + "</p>" : "") + "</div>";
   }
 
   // Commission terms (content/hire.json → terms). Shown only when enabled and it has items.
@@ -851,6 +889,7 @@
     loadJSON("content/hire.json", fb.hire || null),
     loadJSON("content/products.json", fb.products || null)
   ]).then(function (all) {
+    window.__HQ_HIRE = all[7] || null;
     applySettings(all[0]);
     renderNews(all[1]);
     renderVideos(all[2], all[3]);

@@ -200,18 +200,49 @@ content:
               media: images
           - name: image_alt
             type: string
+      - name: support_hub
+        label: Support / Hire hub heading
+        description: Heading of the Support / Hire Xeno Trunks section (between Work with me and Patreon).
+        type: object
+        fields:
+          - name: enabled
+            label: Show the hub section
+            type: boolean
+          - name: kicker
+            type: string
+          - name: title
+            type: string
+          - name: intro
+            type: text
+      - name: hub_patreon
+        label: Support hub – Patreon card
+        description: Patreon card in the Support / Hire hub. Default link #patreon jumps to the Patreon section on this page, so the Patreon link isn't repeated.
+        type: object
+        fields:
+          - name: enabled
+            type: boolean
+          - name: kicker
+            type: string
+          - name: title
+            type: string
+          - name: text
+            type: text
+          - name: button_label
+            type: string
+          - name: url
+            type: string
       - name: paypal
-        label: PayPal button (OFF until approved)
+        label: Support Xeno Trunks tip button (voluntary tips only, not commissions)
         type: object
         fields:
           - name: enabled
             label: Show the PayPal button
             type: boolean
-            description: Leave OFF until the PayPal Business account is verified and Xeno Trunks has approved what supporters see. While off, no payment link is shown and no PayPal code ever loads.
+            description: Shows the voluntary tip button in the Support / Hire hub. While off, nothing is shown and no PayPal code ever loads.
           - name: url
             label: PayPal donate link (public link only)
             type: string
-            description: Only a public https://www.paypal.com/donate/... or https://paypal.me/... link. NEVER put passwords, client IDs, secrets or bank details here — this repository is public.
+            description: Only the public tip link (https://www.paypal.com/ncp/payment/...). Never the commission link, and NEVER passwords, client IDs, secrets or bank details — this repository is public.
           - name: kicker
             type: string
           - name: title
@@ -1014,7 +1045,7 @@ content:
                 type: boolean
       - name: payment
         label: Commission payment (PayPal)
-        description: Button for clients to pay for a commission after the scope and price are agreed on Discord. This is not the support/donate PayPal block in settings.
+        description: Commission block in the Support / Hire hub, with the button for clients to pay after the scope and price are agreed on Discord. This is not the tip PayPal block in settings.
         type: object
         fields:
           - name: enabled
@@ -1030,9 +1061,21 @@ content:
             type: string
           - name: note
             type: text
+          - name: intro
+            label: Intro (commissions are paid work, quoted per job)
+            type: text
+          - name: enquiry_label
+            label: Enquiry button text
+            type: string
+          - name: enquiry_url
+            label: Enquiry button link (e.g. #hire)
+            type: string
+          - name: invoice_note
+            label: 50/50 PayPal invoice note
+            type: text
       - name: terms
         label: Commission terms
-        description: Short terms shown under the payment button on Work with me.
+        description: Short terms shown in the Support / Hire hub, under the commission and tip blocks.
         type: object
         fields:
           - name: enabled

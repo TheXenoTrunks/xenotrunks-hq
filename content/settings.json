@@ -127,14 +127,15 @@
     ]
   },
   "paypal": {
-    "enabled": false,
-    "kicker": "PayPal",
+    "enabled": true,
+    "kicker": "Support · Voluntary tip",
     "title": "Support coming soon",
     "text": "PayPal support will be added once the Business account is verified. There is no payment link yet.",
     "button_label": "Coming soon",
     "live_title": "Support Xeno Trunks",
-    "live_text": "Help keep the mods, guides and Time Patrol events going with a one-off PayPal contribution.",
-    "live_button_label": "Support Xeno Trunks on PayPal"
+    "live_text": "Enjoying my free mods? A one-off tip on PayPal helps me keep making more mods, quests and guides. Tips are completely optional, and nothing is owed in return. This is not for commission payments.",
+    "live_button_label": "Support Xeno Trunks (tip on PayPal)",
+    "url": "https://www.paypal.com/ncp/payment/PLB-T465MJKFMWVK"
   },
   "community": {
     "kicker": "Community",
@@ -231,5 +232,19 @@
     ],
     "image": "assets/uploads/7071-web.jpg",
     "image_alt": "Xeno Trunks (custom character) drawing his sword beside the Xeno Time Patrol TP logo."
+  },
+  "support_hub": {
+    "enabled": true,
+    "kicker": "Support / Hire",
+    "title": "Support / Hire Xeno Trunks.",
+    "intro": "Thanks for being part of the Time Patrol. Here’s every way to hire me or support my work, all in one place."
+  },
+  "hub_patreon": {
+    "enabled": true,
+    "kicker": "Patreon · Monthly",
+    "title": "Join the Patreon",
+    "text": "Back my ongoing work each month and see the ranks and what each one gets.",
+    "button_label": "See the Patreon ranks",
+    "url": "#patreon"
   }
 }

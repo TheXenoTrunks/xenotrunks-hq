@@ -328,6 +328,22 @@
     .time-note { margin-top: 22px; padding: 14px 18px; border-left: 3px solid var(--cyan); background: var(--frame); border-radius: 0 8px 8px 0; }
     .time-note h4 { margin: 0 0 4px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--pink); }
     .time-note p { margin: 0; color: var(--muted); line-height: 1.5; }
+    .hub-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+    .hub-side { display: grid; gap: 20px; }
+    .hub-grid .hire-pay { margin-top: 0; }
+    .hire-pay .hub-intro { margin: 10px 0 0; color: var(--muted); line-height: 1.55; }
+    .hire-pay .hire-cta + .hire-cta { margin-top: 12px; }
+    .hire-pay .hub-invoice { margin: 14px 0 0; font-size: 0.92rem; color: var(--muted); line-height: 1.5; }
+    #paypal.paypal-tip { padding: 20px 22px; border: 1px solid rgba(76, 165, 221, 0.55); border-radius: 8px; background: var(--panel); }
+    #paypal.paypal-tip .kicker { margin: 0 0 6px; }
+    #paypal.paypal-tip h3 { margin: 0; }
+    #paypal.paypal-tip p { margin: 10px 0 16px; color: var(--muted); line-height: 1.55; }
+    .hub-patreon { padding: 20px 22px; border: 1px solid var(--line, rgba(76,165,221,0.35)); border-radius: 8px; background: var(--panel); }
+    .hub-patreon .kicker { margin: 0 0 6px; }
+    .hub-patreon h3 { margin: 0; }
+    .hub-patreon p { margin: 10px 0 16px; color: var(--muted); line-height: 1.55; }
+    #hub-terms .hire-terms { margin-top: 24px; }
+    @media (max-width: 860px) { .hub-grid { grid-template-columns: minmax(0, 1fr); } }
     .hire-pay { margin-top: 32px; padding: 20px 22px; border: 1px solid rgba(196, 44, 116, 0.55); border-radius: 8px; background: var(--panel); }
     .hire-pay .kicker { margin: 0 0 6px; }
     .hire-pay h3 { margin: 0; }
