@@ -1,3 +1,12 @@
+# Update 27 (15 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main.
+
+- **Branded images on the Support / Hire hub:** the Commissions card now has a branded "Custom Quest Commissions / Paid work" image (orange and magenta, sword art) and the Support card has a "Support Xeno Trunks / Optional tip" image (cyan, circular portrait). Both use his existing Time Patrol logo and art, in the Patreon colours and fonts. No AI generated art.
+- Images are in assets/hub/ (900x473 JPG, about 80 KB each). They are plain pictures with alt text, not links, so each PayPal link still appears once.
+- New optional `image` and `image_alt` fields on content/hire.json "payment" and content/settings.json "paypal". CMS fields added in .pages.yml. Rendered by site.js only when the path starts with assets/ and ends in jpg, png or webp.
+- Fallback copies and assets/css/base.css regenerated.
+
 # Update 26 (15 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main.

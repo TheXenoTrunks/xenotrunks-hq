@@ -214,7 +214,8 @@
         if (payOk) {
           box.hidden = false;
           box.className = "paypal-tip";
-          box.innerHTML = '<p class="kicker">' + esc(pay.kicker || "PayPal") + "</p><h3>" + esc(title) + "</h3><p>" + esc(text) + "</p>" + payBtn;
+          var timg = /^assets\/[\w\/.\-]+\.(jpg|jpeg|png|webp)$/i.test(pay.image || "") ? '<img class="hub-img" src="' + esc(pay.image) + '" width="900" height="473" alt="' + esc(pay.image_alt || "") + '" loading="lazy">' : "";
+          box.innerHTML = timg + '<p class="kicker">' + esc(pay.kicker || "PayPal") + "</p><h3>" + esc(title) + "</h3><p>" + esc(text) + "</p>" + payBtn;
         } else if (box.closest("#support")) {
           // Support hub: when off, show nothing at all.
           box.hidden = true;
@@ -731,7 +732,8 @@
     var url = safeUrl(pay.button_url);
     if (!/^https:\/\//i.test(url)) return "";
     var enq = safeUrl(pay.enquiry_url);
-    return '<div class="hire-pay" id="hire-pay">' +
+    var pimg = /^assets\/[\w\/.\-]+\.(jpg|jpeg|png|webp)$/i.test(pay.image || "") ? '<img class="hub-img" src="' + esc(pay.image) + '" width="900" height="473" alt="' + esc(pay.image_alt || "") + '" loading="lazy">' : "";
+    return '<div class="hire-pay" id="hire-pay">' + pimg +
       (pay.kicker ? '<p class="kicker">' + esc(pay.kicker) + "</p>" : "") +
       (pay.title ? "<h3>" + esc(pay.title) + "</h3>" : "") +
       (pay.intro ? '<p class="hub-intro">' + txt(pay.intro) + "</p>" : "") +

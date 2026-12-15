@@ -264,6 +264,13 @@ content:
             label: Button text when on
             type: string
             description: "Default: Support Xeno Trunks on PayPal"
+          - name: image
+            label: Card image (assets/hub/xt-support-card.jpg)
+            type: string
+            description: Branded tip card image (900x473). Path inside the site's assets folder.
+          - name: image_alt
+            label: Card image description (alt text)
+            type: text
       - name: community
         label: Community cards
         type: object
@@ -1072,6 +1079,13 @@ content:
             type: string
           - name: invoice_note
             label: 50/50 PayPal invoice note
+            type: text
+          - name: image
+            label: Card image (assets/hub/xt-commission-card.jpg)
+            type: string
+            description: Branded commissions card image (900x473). Path inside the site's assets folder.
+          - name: image_alt
+            label: Card image description (alt text)
             type: text
       - name: terms
         label: Commission terms

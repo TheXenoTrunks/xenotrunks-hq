@@ -143,7 +143,9 @@
     "intro": "Want your own custom Xenoverse 2 quest? Commissions are paid work. Every job is quoted individually: message me on Discord first, and we agree the scope and price before any payment.",
     "enquiry_label": "Send a commission enquiry",
     "enquiry_url": "#hire",
-    "invoice_note": "Bigger jobs can be paid by PayPal invoice, split 50% upfront and 50% on delivery, if we agree that first. I’ll send the invoice once we’ve agreed."
+    "invoice_note": "Bigger jobs can be paid by PayPal invoice, split 50% upfront and 50% on delivery, if we agree that first. I’ll send the invoice once we’ve agreed.",
+    "image": "assets/hub/xt-commission-card.jpg",
+    "image_alt": "Xeno Trunks custom quest commissions: paid work, quoted per job and agreed before you pay. Xeno Trunks (custom character) with his sword, beside the Time Patrol logo."
   },
   "terms": {
     "enabled": true,
