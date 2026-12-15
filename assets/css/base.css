@@ -328,6 +328,10 @@
     .time-note { margin-top: 22px; padding: 14px 18px; border-left: 3px solid var(--cyan); background: var(--frame); border-radius: 0 8px 8px 0; }
     .time-note h4 { margin: 0 0 4px; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--pink); }
     .time-note p { margin: 0; color: var(--muted); line-height: 1.5; }
+    .hire-pay { margin-top: 32px; padding: 20px 22px; border: 1px solid rgba(196, 44, 116, 0.55); border-radius: 8px; background: var(--panel); }
+    .hire-pay .kicker { margin: 0 0 6px; }
+    .hire-pay h3 { margin: 0; }
+    .hire-pay .hire-cta { margin-top: 14px; }
     .portfolio { margin-top: 32px; }
     .portfolio .pf-intro { color: var(--muted); max-width: 46rem; margin: 6px 0 16px; }
     .pf-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }

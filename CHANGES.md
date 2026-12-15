@@ -1,3 +1,11 @@
+# Update 24 (15 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged.
+
+- **Work with me:** added a "Pay for an agreed commission (PayPal)" button under the enquiry form, linking to Xeno Trunks' PayPal commission payment page (https://www.paypal.com/ncp/payment/J5X7PZENXP5GW), opening in a new tab. Note: only pay after Xeno Trunks has confirmed scope and price on Discord; payment goes through PayPal's secure page; never send passwords or card details in DMs. New optional `content/hire.json → payment` block (`enabled`, `button_label`, `button_url`, `note`), rendered by `site.js` only when enabled and the link is https; CMS fields added in `.pages.yml`.
+- **Wording:** status line, Price row, step 3 and the form checkbox no longer say "Commissions aren't open" / "No payment is taken through this site"; they now say to start with an enquiry and pay on PayPal only after the scope and price are agreed. Discord enquiry stays step 1. No prices added.
+- **Unchanged:** the support/donate PayPal block in `content/settings.json` stays `enabled: false`. Fallback copies regenerated.
+
 # Update 23 (14 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.

@@ -1,7 +1,7 @@
 {
   "kicker": "Commissions · Work with me",
   "title": "Your quest, scripted.",
-  "status": "Enquiries only. Not yet open for bookings.",
+  "status": "Start with an enquiry. Pay only after we’ve agreed the scope and price.",
   "intro": "Got a what-if you want to play? Custom Parallel Quest scripting for Xenoverse 2 on PC is a paid service. Every commission is quoted individually, after I’ve reviewed the scope and the licensing and IP requirements: whose assets it would use and whether their authors allow it. For now, send me your idea and I’ll tell you if I can build it.",
   "service": {
     "name": "Custom Parallel Quest",
@@ -63,7 +63,7 @@
       },
       {
         "label": "Price",
-        "value": "Quoted individually after I review scope and licensing. No payment is taken through this site."
+        "value": "Quoted individually after I review scope and licensing. Payment happens on PayPal only after we’ve agreed the scope and price."
       }
     ]
   },
@@ -78,8 +78,8 @@
       "text": "I check what it needs, which assets it would use and whether their authors allow it. Then I tell you if I can build it and roughly how long it would take."
     },
     {
-      "title": "Nothing is booked or paid yet",
-      "text": "Commissions aren’t open. No booking is made and no payment is taken through this site."
+      "title": "Agree the quote, then pay on PayPal",
+      "text": "Once we’ve agreed the scope and price on Discord, you pay through my PayPal commission link below. Nothing is booked or paid when you send an enquiry, and no payment is taken through this site itself."
     }
   ],
   "button_label": "Open Discord to send it",
@@ -92,7 +92,7 @@
     "contact_email": "",
     "email_label": "Email it instead",
     "copy_label": "Copy enquiry",
-    "agree_text": "I understand this is fan-made work. No official game files, ripped models or other modders’ work will be sold, and nothing is booked or paid yet."
+    "agree_text": "I understand this is fan-made work. No official game files, ripped models or other modders’ work will be sold, and sending an enquiry doesn’t book or pay for anything."
   },
   "time_note": {
     "title": "Why custom work takes time",
@@ -132,5 +132,13 @@
         "hidden": false
       }
     ]
+  },
+  "payment": {
+    "enabled": true,
+    "kicker": "Payment",
+    "title": "Already agreed a commission?",
+    "button_label": "Pay for an agreed commission (PayPal)",
+    "button_url": "https://www.paypal.com/ncp/payment/J5X7PZENXP5GW",
+    "note": "Only pay after Xeno Trunks has confirmed the scope and price with you on Discord. Payment goes through PayPal’s secure page. Never send passwords or card details in DMs."
   }
 }

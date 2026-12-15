@@ -676,6 +676,7 @@
       portfolioHtml(data.portfolio) +
       (steps ? '<h3 class="steps-title">How it works</h3><ol class="hire-steps">' + steps + "</ol>" : "") +
       formHtml +
+      commissionPayHtml(data.payment) +
       (data.rules ? '<p class="rules">' + txt(data.rules) + "</p>" : "");
     if (f.enabled !== false) bindEnquiry(email);
 
@@ -687,6 +688,18 @@
         }) +
         '<p class="ferr" id="' + id + '-err" hidden></p></div>';
     }
+  }
+
+  // Commission payment button (content/hire.json → payment). Only shown when enabled and the link is https.
+  function commissionPayHtml(pay) {
+    if (!pay || pay.enabled === false) return "";
+    var url = safeUrl(pay.button_url);
+    if (!/^https:\/\//i.test(url)) return "";
+    return '<div class="hire-pay" id="hire-pay">' +
+      (pay.kicker ? '<p class="kicker">' + esc(pay.kicker) + "</p>" : "") +
+      (pay.title ? "<h3>" + esc(pay.title) + "</h3>" : "") +
+      '<div class="hire-cta"><a class="btn outline" id="hire-pay-btn" ' + linkAttrs(url) + ">" + esc(pay.button_label || "Pay for an agreed commission (PayPal)") + "</a>" +
+      (pay.note ? "<small>" + txt(pay.note) + "</small>" : "") + "</div></div>";
   }
 
   function bindEnquiry(email) {

@@ -1012,6 +1012,24 @@ content:
                 description: to_confirm = hidden from the public until it's confirmed as a commission and the client is OK with it being shown.
               - name: hidden
                 type: boolean
+      - name: payment
+        label: Commission payment (PayPal)
+        description: Button for clients to pay for a commission after the scope and price are agreed on Discord. This is not the support/donate PayPal block in settings.
+        type: object
+        fields:
+          - name: enabled
+            type: boolean
+          - name: kicker
+            type: string
+          - name: title
+            type: string
+          - name: button_label
+            type: string
+          - name: button_url
+            label: PayPal commission link (https only)
+            type: string
+          - name: note
+            type: text
       - name: steps
         type: object
         list: true
