@@ -1,3 +1,12 @@
+# Update 28 (15 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main.
+
+- **Tip button now uses PayPal.me:** the Support Xeno Trunks card in the Support / Hire hub now links to https://www.paypal.com/paypalme/XenoTrunks (short form paypal.me/XenoTrunks), approved by Xeno Trunks on 15 Dec 2026. Supporters type their own tip amount.
+- The old fixed $5 tip link is retired and no longer used anywhere on the site. It was not deleted in PayPal.
+- Wording unchanged: tips are optional, and "This is not for commission payments." Card image and look unchanged.
+- Changed content/settings.json `paypal.url`. Fallback copies regenerated. The old link's ID was also removed from the Update 26 note in this file.
+
 # Update 27 (15 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main.
@@ -13,7 +22,7 @@ Not live. Needs Xeno Trunks' approval before merging preview to main.
 
 - **New "Support / Hire Xeno Trunks" hub** (`#support`), between Work with me and Patreon. It puts every way to hire or support Xeno Trunks in one place:
   - **Commissions (paid work):** "Hire me for a custom commission". Says every job is quoted individually and agreed on Discord before payment. Has a "Send a commission enquiry" button (jumps to the enquiry form), the existing "Pay for an agreed commission (PayPal)" button (https://www.paypal.com/ncp/payment/J5X7PZENXP5GW), and a note that bigger jobs can be paid by PayPal invoice, split 50% upfront and 50% on delivery, if agreed first.
-  - **Support Xeno Trunks (voluntary tip):** separate card with the tip button to https://www.paypal.com/ncp/payment/PLB-T465MJKFMWVK. Says tips are optional and "This is not for commission payments." The `paypal` block in content/settings.json is now enabled with this tip link.
+  - **Support Xeno Trunks (voluntary tip):** separate card with the tip button to the old fixed $5 tip link (since replaced by PayPal.me in Update 28). Says tips are optional and "This is not for commission payments." The `paypal` block in content/settings.json is now enabled with this tip link.
   - **Patreon:** "See the Patreon ranks" jumps to the Patreon section on this page, so the Patreon link isn't repeated.
   - **Commission terms:** moved here from under the Work with me form. The tip line now reads "Looking to support my free mods instead? ...".
 - **Each PayPal link appears once:** the commission button and terms were moved out of Work with me into the hub, and the old PayPal placeholder under Patreon was removed.
