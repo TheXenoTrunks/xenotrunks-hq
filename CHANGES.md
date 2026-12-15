@@ -1,3 +1,8 @@
+# Update 31 (15 Dec 2026, preview branch)
+
+- **No Perth times in news:** the old ended raid cards (vs Super 17 Lite, vs Gohan (Beast) Lite, vs Broly Lite) and the Final Festival card no longer show Perth times in their summaries. They now use UTC instead, matching the UTC times already shown on those cards. Scheduling fields (ISO dates with +08:00) are unchanged and are not shown on the page.
+- Fallback copies regenerated.
+
 # Update 30 (15 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main.
