@@ -61,11 +61,11 @@
     "image": "assets/xeno-trunks-portrait.jpg",
     "image_alt": "Illustrated portrait of Xeno Trunks (custom character).",
     "free_note": "My already released quests are free to download for now, with or without Patreon.",
-    "price_note": "Prices are in Australian dollars. Patreon may show the price in your own currency.",
+    "price_note": "Prices are in US dollars (USD). Patreon may show the price in your own currency.",
     "tiers": [
       {
         "name": "Time Patroller",
-        "price": "A$5 / month",
+        "price": "$5 / month",
         "note": "",
         "perks": [
           {
@@ -84,7 +84,7 @@
       },
       {
         "name": "Elite Time Patroller",
-        "price": "A$10 / month",
+        "price": "$10 / month",
         "note": "Most popular",
         "perks": [
           {
@@ -107,7 +107,7 @@
       },
       {
         "name": "Hero Society",
-        "price": "A$22 / month",
+        "price": "$22 / month",
         "note": "Only 5 spots",
         "perks": [
           {

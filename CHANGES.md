@@ -1,3 +1,10 @@
+# Update 32 (16 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main.
+
+- **Patreon tiers now USD:** Patreon was switched from AUD to USD on 16 Dec 2026. The rank cards now show $5 / month (Time Patroller), $10 / month (Elite Time Patroller) and $22 / month (Hero Society). The price note now says "Prices are in US dollars (USD). Patreon may show the price in your own currency."
+- Fallback copies regenerated.
+
 # Update 31 (15 Dec 2026, preview branch)
 
 - **No Perth times in news:** the old ended raid cards (vs Super 17 Lite, vs Gohan (Beast) Lite, vs Broly Lite) and the Final Festival card no longer show Perth times in their summaries. They now use UTC instead, matching the UTC times already shown on those cards. Scheduling fields (ISO dates with +08:00) are unchanged and are not shown on the page.
