@@ -1,3 +1,11 @@
+# Update 33 (16 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the new official raid RAID: vs Cell Max (Lite) (Bandai information post id1866, published 16 Dec 2026, 18:00 JST). PlayStation, Nintendo Switch and Steam run 17 Dec, 8:00 PM – 23 Dec, 10:00 PM PT (18 Dec, 04:00 UTC – 24 Dec, 06:00 UTC). Xbox (official Japanese clock) runs 18 Dec, 4:00 AM – 24 Dec, 6:00 AM JST (17 Dec, 19:00 UTC – 23 Dec, 21:00 UTC). New tp_a card `assets/uploads/raid-cell-max-lite.webp`. Cell Max suit pieces are described in English only, because their official English names are not confirmed yet. Checked-on date moved to 16 Dec.
+- **Checked, unchanged:** no new online events since World Tournament id1865 (ended, already in past tense); no new official XV2 posts on @dbgame_official or @dragonballgames since the 14 Dec Fashion Contest loading screens announcement (already on the site); Final Festival is in Week 7 (14–20 Dec, Parallel Quest), so the Week 7 card image is current; Festival Shop is on Shop List C until 20 Dec, 23:59 UTC.
+- Fallback copies regenerated.
+
 # Update 32 (16 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main.
