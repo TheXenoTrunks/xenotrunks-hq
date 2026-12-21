@@ -1,3 +1,12 @@
+# Update 34 (21 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the official Dragon Ball Super: Beerus broadcast campaign, announced 21 Dec 2026 by the official Japanese (@dbgame_official) and English (@dragonballgames) Dragon Ball Games accounts on X. All Time Patrollers receive Goku, Vegeta and Frieza loading screen illustrations via Timespace Delivery; distribution began 21 Dec 2026, 01:00 UTC (10:00 JST), on a rolling basis, with no end date given. Source links to the English official post. New tp_a card `assets/uploads/beerus-anime-loading-screens.webp`, built from the official campaign image with the official logos and the printed "Loading..." marks removed.
+- **Updated:** the Final Festival card image now shows Week 8: Raid Quest (21–27 Dec 2026), in the same tp_a design as the Week 7 card (`assets/uploads/festival-final-week-8.webp`). Stored title and image alt text updated to Week 8; the re-checked date in the summary moved to 21 December 2026.
+- **Checked, unchanged:** no new official online events or raids on the Bandai XV2 information listing since raid id1866 (Cell Max Lite, still running until 23–24 Dec platform windows); the World Tournaments id1863–id1865 ended earlier and are already in Past events; Festival Shop moves to Shop List A from Week 8 (21 Dec 2026, 00:00 UTC), which the existing Festival Shop card already lists. The Final Festival halfway standings posts (21 Dec) are a progress update with no new dates or rewards, so no card was added.
+- Checked-on date moved to 21 Dec. Fallback copies regenerated.
+
 # Update 33 (16 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
