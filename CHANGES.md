@@ -1,3 +1,11 @@
+# Update 35 (23 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the new official raid RAID: vs Pikkon (Lite) (Bandai information post id1868, published 23 Dec 2026, 18:00 JST). PlayStation, Nintendo Switch and Steam run 24 Dec, 8:00 PM – 30 Dec, 10:00 PM PT (25 Dec, 04:00 UTC – 31 Dec, 06:00 UTC). Xbox (official Japanese clock) runs 25 Dec, 4:00 AM – 31 Dec, 6:00 AM JST (24 Dec, 19:00 UTC – 30 Dec, 21:00 UTC). Rewards include Fu's Clothes pieces (Hands, Bottom, Top, Shoes) and Artwork 152, 637 and 105. New tp_a card `assets/uploads/raid-pikkon-lite.webp`, built from the official raid image with the printed credit mark removed. Checked-on date moved to 23 Dec.
+- **Checked, unchanged:** RAID vs Cell Max (Lite) (id1866) is still running until 24 Dec, 06:00 UTC, so it stays in present tense; no new online events since World Tournament id1865; no new official XV2 posts on @dbgame_official or @dragonballgames since the 21 Dec Beerus campaign (already on the site); Final Festival is in Week 8 (21–27 Dec, Raid Quest), so the Week 8 card image is current.
+- Fallback copies regenerated.
+
 # Update 34 (21 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
