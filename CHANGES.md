@@ -1,3 +1,12 @@
+# Update 36 (24 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the official Year-end & New Year boost campaign (Bandai information post id1873, published 23 Dec 2026, 22:00 JST). All platforms: 3× EXP & Zeni from 24 Dec, 00:00 to 30 Dec, 23:59 JST (23 Dec, 15:00 UTC – 30 Dec, 14:59 UTC); 2× TP Medals from 31 Dec, 00:00 to 6 Jan, 23:59 JST (30 Dec, 15:00 UTC – 6 Jan, 14:59 UTC); 3× EXP & Zeni from 7 Jan, 00:00 to 13 Jan, 23:59 JST (6 Jan, 15:00 UTC – 13 Jan, 14:59 UTC); and 2× TP Medals from 14 Jan, 00:00 to 20 Jan, 23:59 JST (13 Jan, 15:00 UTC – 20 Jan, 14:59 UTC). The official English Dragon Ball Games account on X announced the first period on 24 Dec 2026. New tp_a card `assets/uploads/year-end-boost-campaign-id1873.webp`, in the same news-card design as the other cards, using Xeno Trunks' own Conton City screenshot because the official campaign notice has no image. The generated tp_a guide sheet was not used as the card image because its schedule text is too small at news-card size.
+- **Ended:** RAID vs Cell Max (Lite) (id1866). The last platform window closed on 24 Dec 2026 at 06:00 UTC (2:00 PM Perth). Date label now says ended, and the summary is in past tense.
+- **Checked, unchanged:** RAID vs Pikkon (Lite) (id1868) is still upcoming (preview Update 35, not yet on main). Final Festival is still Week 8 (21–27 Dec, Raid Quest), so the Week 8 card image is current. No other new official XV2 posts on @dbgame_official or @dragonballgames.
+- Checked-on date moved to 24 Dec. Fallback copies regenerated.
+
 # Update 35 (23 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
