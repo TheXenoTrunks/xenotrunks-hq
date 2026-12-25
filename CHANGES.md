@@ -1,3 +1,11 @@
+# Update 37 (25 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the official limited-time login bonus (Bandai information post id1874, published 25 Dec 2026, 00:00 JST). All platforms: 25 Dec 2026, 00:00 to 17 Jan 2027, 23:59 JST (24 Dec 2026, 15:00 UTC to 17 Jan 2027, 14:59 UTC). Rewards are loading screen illustrations of memorable scenes from Xenoverse 2's history; logging in for 7 days during the event gives every illustration. The official English Dragon Ball Games account on X announced it on 25 Dec 2026. New tp_a card assets/uploads/login-bonus-limited-id1874.webp, built from the official collage in the same news-card design as the other cards.
+- **Checked, unchanged:** Year-end & New Year boost campaign (id1873) is still live through 20 Jan 2027. RAID vs Pikkon (Lite) (id1868) is live and runs to 31 Dec 2026. RAID vs Cell Max (Lite) is already in past tense. Final Festival is still Week 8 (21–27 Dec, Raid Quest), so the Week 8 card image is current. No newer official XV2 raid. Bandai Namco Europe news listing has no newer Xenoverse 2 item.
+- Checked-on date moved to 25 Dec. Fallback copies regenerated.
+
 # Update 36 (24 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
