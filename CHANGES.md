@@ -1,3 +1,11 @@
+# Update 38 (28 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Updated:** the Final Festival card image now shows Week 9: Elite Patroller Match (28 Dec 2026–3 Jan 2027), in the same tp_a design as the Week 8 card (`assets/uploads/festival-final-week-9.webp`). Stored title and image alt text updated to Week 9; the re-checked date in the summary moved to 28 December 2026. Week 9 started 28 Dec 2026, 00:00 Perth, after Week 8 (Raid Quest) ended 27 Dec 2026, 23:59 Perth.
+- **Checked, unchanged:** limited-time login bonus (id1874) is still live through 17 Jan 2027, 14:59 UTC. Year-end & New Year boost campaign (id1873) is still live through 20 Jan 2027, and the current period is still 3× EXP & Zeni until 30 Dec, 23:59 JST. RAID vs Pikkon (Lite) (id1868) is live and runs to 31 Dec 2026. RAID vs Cell Max (Lite) is already in past tense. Festival Shop stays on Shop List A through Week 9 (until 3 Jan 2027, 23:59 UTC). No newer official XV2 information post than id1874. No new official XV2 posts on @dbgame_official or @dragonballgames since the 25 Dec login bonus. Bandai Namco Europe news listing has no newer Xenoverse 2 item.
+- Checked-on date moved to 28 Dec. Fallback copies regenerated.
+
 # Update 37 (25 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.

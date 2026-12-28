@@ -3,8 +3,8 @@
   "title": "This week in the Time Patrol.",
   "intro": "Official raids and events, in short. Full details are at each official source.",
   "show_images": true,
-  "updated": "2026-12-25",
-  "updated_note": "Checked 25 Dec 2026. Status badges are computed from starts_at / ends_at (and platform windows) in the visitor’s current time. Ended raids and events move to Past events automatically. Announcements with no end date stay visible.",
+  "updated": "2026-12-28",
+  "updated_note": "Checked 28 Dec 2026. Status badges are computed from starts_at / ends_at (and platform windows) in the visitor’s current time. Ended raids and events move to Past events automatically. Announcements with no end date stay visible.",
   "items": [
     {
       "id": "login-bonus-limited-id1874",
@@ -398,11 +398,11 @@
       "kind": "event",
       "hidden": false,
       "kicker": "Festival of Universes",
-      "title": "Final Festival — Week 8: Raid Quest",
+      "title": "Final Festival — Week 9: Elite Patroller Match",
       "date_label": "30 Oct 2026 – 15 Feb 2027 (Game Mode of the Week timetable)",
       "starts_at": "2026-10-30T00:00:00+08:00",
       "ends_at": "2027-02-15T08:59:00+09:00",
-      "summary": "The official Final Festival of Universes (Last World Tournament) is still underway (re-checked 21 December 2026). It started on 30 October 2026, after a free 10th-anniversary update on 27 October. The Time Patrol game mode changes weekly: the official December Game Mode of the Week calendar, posted 7 December 2026 by the official Japanese and English Dragon Ball Games accounts on X, lists Week 6 (7–13 Dec) as Elite Patroller Match, Week 7 (14–20 Dec) as Parallel Quest, Week 8 (21–27 Dec) as Raid Quest and Week 9 (28 Dec–3 Jan) as Elite Patroller Match (see the timetable below). Raise camaraderie with Trunks, the Supreme Kai of Time or Fu to unlock special illustrations. A commemorative Gi and medal from the festival can unlock related items in Xenoverse 3 (2027) through Bandai Namco ID linkage. The official Japanese information post lists the in-game event through 15 February 2027, 8:59 AM JST (14 February 2027, 23:59 UTC), and states that the maximum Star Coins obtainable is about 25 times the previous tournament.",
+      "summary": "The official Final Festival of Universes (Last World Tournament) is still underway (re-checked 28 December 2026). It started on 30 October 2026, after a free 10th-anniversary update on 27 October. The Time Patrol game mode changes weekly: the official December Game Mode of the Week calendar, posted 7 December 2026 by the official Japanese and English Dragon Ball Games accounts on X, lists Week 6 (7–13 Dec) as Elite Patroller Match, Week 7 (14–20 Dec) as Parallel Quest, Week 8 (21–27 Dec) as Raid Quest and Week 9 (28 Dec–3 Jan) as Elite Patroller Match (see the timetable below). Raise camaraderie with Trunks, the Supreme Kai of Time or Fu to unlock special illustrations. A commemorative Gi and medal from the festival can unlock related items in Xenoverse 3 (2027) through Bandai Namco ID linkage. The official Japanese information post lists the in-game event through 15 February 2027, 8:59 AM JST (14 February 2027, 23:59 UTC), and states that the maximum Star Coins obtainable is about 25 times the previous tournament.",
       "source_label": "Bandai Namco Entertainment",
       "source_url": "https://www.bandainamcoent.com/news/dragon-ball-xenoverse-2-celebrate-the-10th-anniversary",
       "weeks_note": "Game Mode of the Week timetable as posted by Xeno Time Patrol for the official Final Festival. Week badges update automatically from the dates below.",
@@ -472,8 +472,8 @@
         }
       ],
       "title_prefix": "Final Festival",
-      "image": "assets/uploads/festival-final-week-8.webp",
-      "image_alt": "Xeno Time Patrol card: four Time Patrollers in festival outfits posing on the Final Festival stage in Conton City, titled Final Festival Week 8: Raid Quest, 21–27 Dec 2026.",
+      "image": "assets/uploads/festival-final-week-9.webp",
+      "image_alt": "Xeno Time Patrol card: four Time Patrollers in festival outfits posing on the Final Festival stage in Conton City, titled Final Festival Week 9: Elite Patroller Match, 28 Dec 2026–3 Jan 2027.",
       "image_credit": "Xeno Time Patrol design; character art © Bandai Namco Entertainment Inc. / Bird Studio, Shueisha, Toei Animation"
     },
     {
