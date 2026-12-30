@@ -1,3 +1,11 @@
+# Update 39 (30 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Added:** news card for the new official raid RAID: vs Beerus (Lite) (Bandai information post id1869, published 30 Dec 2026, 18:00 JST). PlayStation, Nintendo Switch and Steam run 31 Dec, 8:00 PM – 6 Jan, 10:00 PM PT (1 Jan, 04:00 UTC – 7 Jan, 06:00 UTC). Xbox (official Japanese clock) runs 1 Jan, 4:00 AM – 7 Jan, 6:00 AM JST (31 Dec, 19:00 UTC – 6 Jan, 21:00 UTC). Rewards include Beerus' Clothes pieces (Hands, Bottom, Top, Shoes), Trendy Swim Shorts (Lower Body), Trendy Bikini pieces, Artwork 237 and 630, and Super Souls. New tp_a card assets/uploads/raid-beerus-lite.webp, built from the official raid image with the printed credit mark removed.
+- **Checked, unchanged:** RAID vs Pikkon (Lite) (id1868) is still live and runs to 31 Dec 2026, 06:00 UTC. Final Festival is still Week 9 (28 Dec 2026–3 Jan 2027, Elite Patroller Match), so the Week 9 card image is current. Limited-time login bonus (id1874) is still live through 17 Jan 2027, 14:59 UTC. Year-end & New Year boost campaign (id1873) is still live through 20 Jan 2027; the 3× EXP & Zeni period runs until 30 Dec, 23:59 JST (30 Dec, 14:59 UTC). The 29 Dec PlayStation Plus reminder is not a new event. No new official XV2 posts on @dbgame_official or @dragonballgames since that reminder.
+- Checked-on date moved to 30 Dec. Fallback copies regenerated.
+
 # Update 38 (28 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.

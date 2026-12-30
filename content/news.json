@@ -3,9 +3,37 @@
   "title": "This week in the Time Patrol.",
   "intro": "Official raids and events, in short. Full details are at each official source.",
   "show_images": true,
-  "updated": "2026-12-28",
-  "updated_note": "Checked 28 Dec 2026. Status badges are computed from starts_at / ends_at (and platform windows) in the visitor’s current time. Ended raids and events move to Past events automatically. Announcements with no end date stay visible.",
+  "updated": "2026-12-30",
+  "updated_note": "Checked 30 Dec 2026. Status badges are computed from starts_at / ends_at (and platform windows) in the visitor’s current time. Ended raids and events move to Past events automatically. Announcements with no end date stay visible.",
   "items": [
+    {
+      "id": "raid-beerus-lite",
+      "kind": "raid",
+      "hidden": false,
+      "kicker": "Raid",
+      "title": "RAID: vs Beerus (Lite)",
+      "date_label": "31 Dec 2026 – 7 Jan 2027 (platform windows)",
+      "starts_at": "2026-12-31T19:00:00+00:00",
+      "ends_at": "2027-01-07T06:00:00+00:00",
+      "summary": "New official raid, published 30 December 2026 in Bandai's information post id1869. The boss starts at level 1, gets stronger with every defeat, and from level 99 the fight loops at level 99. PlayStation, Nintendo Switch and Steam run 31 Dec, 8:00 PM – 6 Jan, 10:00 PM PT (1 Jan, 04:00 UTC – 7 Jan, 06:00 UTC). Xbox (official Japanese clock) runs 1 Jan, 4:00 AM – 7 Jan, 6:00 AM JST (31 Dec, 19:00 UTC – 6 Jan, 21:00 UTC). Participation rewards are Hercule Badge (Common) ×1 and TP Medals ×50. Higher damage tiers also award more TP and STP Medals, Beerus' Clothes pieces (Hands at 5,000, Bottom at 15,000, Top at 30,000 and Shoes at 50,000 damage), Trendy Swim Shorts (Lower Body) at 15,000, Trendy Bikini pieces, Artwork 237 and 630, Super Souls, and the Titles “More” (5,000 damage), “Ragnarok” (30,000 damage), “Reckless” (50,000 damage) and “Avenger” (100,000 damage); see the official post for the full list. Entry is via the Time Rift (big blue hole) on the west side of the Shop Area. The official post says schedule and rewards may change without notice.",
+      "source_label": "Official Xenoverse 2 information (id1869)",
+      "source_url": "https://dbx.bn-ent.net/information/#id1869",
+      "windows": [
+        {
+          "platforms": "PlayStation, Nintendo Switch and Steam",
+          "starts_at": "2026-12-31T20:00:00-08:00",
+          "ends_at": "2027-01-06T22:00:00-08:00"
+        },
+        {
+          "platforms": "Xbox",
+          "starts_at": "2027-01-01T04:00:00+09:00",
+          "ends_at": "2027-01-07T06:00:00+09:00"
+        }
+      ],
+      "image": "assets/uploads/raid-beerus-lite.webp",
+      "image_alt": "Xeno Time Patrol card: Beerus charging a glowing energy sphere, titled vs Beerus Lite, 31 Dec 2026 – 7 Jan 2027.",
+      "image_credit": "Xeno Time Patrol design; in-game screenshot © Bandai Namco Entertainment Inc. / Bird Studio, Shueisha, Toei Animation"
+    },
     {
       "id": "login-bonus-limited-id1874",
       "kind": "event",
