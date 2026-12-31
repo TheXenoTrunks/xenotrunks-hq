@@ -1,3 +1,11 @@
+# Update 40 (31 Dec 2026, preview branch)
+
+Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
+
+- **Ended:** RAID: vs Pikkon (Lite) (Bandai information post id1868). The last platform window closed on 31 Dec 2026 at 06:00 UTC (2:00 PM Perth). Date label now says ended, and the summary is in past tense, matching the earlier Cell Max (Lite) ended wording. It moves to Past events automatically.
+- **Checked, unchanged:** RAID vs Beerus (Lite) (id1869) is still upcoming. Xbox starts 1 Jan 2027, 4:00 AM JST (31 Dec 2026, 19:00 UTC / 1 Jan 2027, 3:00 AM Perth). PlayStation, Nintendo Switch and Steam start 31 Dec 2026, 8:00 PM PT (1 Jan 2027, 04:00 UTC / 1 Jan 2027, 12:00 PM Perth). Final Festival is still Week 9 (28 Dec 2026–3 Jan 2027, Elite Patroller Match), so the Week 9 card image is current. Limited-time login bonus (id1874) is still live through 17 Jan 2027, 14:59 UTC. Year-end & New Year boost campaign (id1873) is still live through 20 Jan 2027; the current period is 2× TP Medals from 31 Dec, 00:00 to 6 Jan, 23:59 JST (30 Dec, 15:00 UTC – 6 Jan, 14:59 UTC). The 31 Dec official X posts about the TP Medals x2 campaign are that same id1873 period, not a new event. No newer official XV2 information post than id1869. Bandai Namco Europe news listing has no newer Xenoverse 2 item.
+- Checked-on date moved to 31 Dec. Fallback copies regenerated.
+
 # Update 39 (30 Dec 2026, preview branch)
 
 Not live. Needs Xeno Trunks' approval before merging preview to main. Layout unchanged (news stays secondary). No prices, payments or release promises.
